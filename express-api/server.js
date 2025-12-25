@@ -9,7 +9,6 @@ const app = express();
 
 const startTime = Date.now();
 
-// Middleware
 app.use(express.json());
 app.use(cors());
 
@@ -19,13 +18,11 @@ app.use((req, res, next) => {
     next();
 });
 
-// Helper function to validate domain format
 function isValidDomain(domain) {
     const domainRegex = /^(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\.)+[a-zA-Z]{2,}$/;
     return domainRegex.test(domain);
 }
 
-// Helper function to get uptime in human-readable format
 function getUptime() {
     const uptimeMs = Date.now() - startTime;
     const seconds = Math.floor(uptimeMs / 1000);
@@ -53,11 +50,16 @@ app.get('/', (req, res) => {
                 description: 'Run subdomain enumeration and return results (takes 5-10 minutes)',
                 method: 'POST',
                 body: {
-                    domain: 'example.com'
+                    domain: 'example.com',
+                    mode: 'active (or passive)'
+                },
+                modes: {
+                    active: 'Full enumeration with HTTP checks, DNS resolution, WHOIS lookups (default)',
+                    passive: 'Only public sources, no direct target contact'
                 },
                 returns: 'Complete enumeration results with discovered subdomains',
                 note: 'This endpoint waits for scan completion before returning',
-                example: 'curl -X POST http://localhost:3000/enumerate -H "Content-Type: application/json" -d \'{"domain":"example.com"}\''
+                example: 'curl -X POST http://localhost:3000/enumerate -H "Content-Type: application/json" -d \'{"domain":"example.com","mode":"active"}\''
             },
             'GET /results/:domain': {
                 description: 'Get enumeration results for a specific domain',
@@ -86,13 +88,13 @@ app.get('/', (req, res) => {
 });
 
 app.post('/enumerate', async (req, res) => {
-    const { domain } = req.body;
+    const { domain, mode = 'active' } = req.body;
 
     if (!domain) {
         return res.status(400).json({
             error: 'Bad Request',
             message: 'Domain is required',
-            example: { domain: 'example.com' }
+            example: { domain: 'example.com', mode: 'active' }
         });
     }
 
@@ -105,23 +107,30 @@ app.post('/enumerate', async (req, res) => {
         });
     }
 
-    // Path to Python script
+    if (mode !== 'active' && mode !== 'passive') {
+        return res.status(400).json({
+            error: 'Bad Request',
+            message: 'Invalid mode. Must be "active" or "passive"',
+            provided: mode,
+            valid_modes: ['active', 'passive']
+        });
+    }
+
     const scriptPath = path.join(__dirname, '..', 'python-script', 'recon.py');
 
     if (!fs.existsSync(scriptPath)) {
-        return res.status(500).json({
+        return res.status(400).json({
             error: 'Internal Server Error',
             message: 'Reconnaissance script not found',
             path: scriptPath
         });
     }
 
-    console.log(`Starting enumeration for ${domain}`);
+    console.log(`Starting enumeration for ${domain} in ${mode} mode`);
     console.log(`This may take 5-10 minutes`);
 
-    // Create promise to wait for process completion
     const runEnumeration = new Promise((resolve, reject) => {
-        const pythonProcess = spawn('python', ['-u', scriptPath, domain], {
+        const pythonProcess = spawn('python', ['-u', scriptPath, domain, mode], {
             cwd: path.join(__dirname, '..'),
             env: { ...process.env, PYTHONUNBUFFERED: '1' }
         });
@@ -144,7 +153,6 @@ app.post('/enumerate', async (req, res) => {
         });
 
         pythonProcess.on('close', (code) => {
-            // Check if results file was created (more reliable than exit code)
             const resultsPath = path.join(__dirname, '..', 'outputs', `${domain}_results.json`);
             const resultsExist = fs.existsSync(resultsPath);
 
@@ -174,10 +182,8 @@ app.post('/enumerate', async (req, res) => {
     });
 
     try {
-        // Wait for enumeration to complete
         await runEnumeration;
 
-        // Read results file
         const resultsPath = path.join(__dirname, '..', 'outputs', `${domain}_results.json`);
 
         if (!fs.existsSync(resultsPath)) {
@@ -188,12 +194,12 @@ app.post('/enumerate', async (req, res) => {
             });
         }
 
-        // Read and return results
         const results = JSON.parse(fs.readFileSync(resultsPath, 'utf8'));
 
         res.json({
             success: true,
             domain: domain,
+            mode: mode,
             timestamp: new Date().toISOString(),
             results: results
         });
@@ -214,7 +220,6 @@ app.post('/enumerate', async (req, res) => {
 app.get('/results/:domain', (req, res) => {
     const { domain } = req.params;
 
-    // Validate domain format
     if (!isValidDomain(domain)) {
         return res.status(400).json({
             error: 'Bad Request',
@@ -308,7 +313,6 @@ app.get('/health', (req, res) => {
     });
 });
 
-// Global error handling middleware
 app.use((err, req, res, next) => {
     console.error('Error:', err.stack);
     res.status(500).json({

@@ -12,6 +12,21 @@ This is a subdomain reconnaissance tool I built using OWASP Amass. It's basicall
 - Makes a network graph showing everything visually
 - Saves all results as JSON + PNG files
 
+## Scan Modes
+
+**Active Mode (default):**
+- Direct DNS queries to target
+- HTTP/HTTPS checks on subdomains
+- WHOIS lookups for IP information
+- Full infrastructure analysis
+- Target will see your IP in logs
+
+**Passive Mode:**
+- Only queries public sources (VirusTotal, Certificate Transparency, etc.)
+- No direct contact with target domain
+- Requires API keys in config.yaml for best results
+- Target has no idea you're scanning
+
 ## Tech used
 
 - Node.js with Express for the API
@@ -67,10 +82,18 @@ curl http://localhost:3000/health
 
 ### 2. Scan a domain
 
+**Active mode (default)** - Full enumeration with HTTP checks, DNS resolution, WHOIS:
 ```bash
 curl -X POST http://localhost:3000/enumerate \
   -H "Content-Type: application/json" \
-  -d '{"domain":"example.com"}'
+  -d '{"domain":"example.com","mode":"active"}'
+```
+
+**Passive mode** - Only public sources, no direct target contact:
+```bash
+curl -X POST http://localhost:3000/enumerate \
+  -H "Content-Type: application/json" \
+  -d '{"domain":"example.com","mode":"passive"}'
 ```
 
 This takes around 5-10 minutes. It returns everything when done.
@@ -172,7 +195,30 @@ docker compose down
 
 ## Config
 
-Edit `config.yaml` to add DNS resolvers or Amass API keys for better results. Right now it just uses public DNS servers.
+Edit `config.yaml` to add DNS resolvers or Amass API keys for better results (especially important for passive mode).
+
+### Adding API Keys
+
+To get better passive mode results, add API keys to config.yaml:
+
+```yaml
+# DNS Configuration
+resolvers:
+  - 8.8.8.8
+  - 1.1.1.1
+
+# API Keys (optional but recommended for passive mode)
+datasources:
+  - name: VirusTotal
+    apikey: YOUR_VIRUSTOTAL_API_KEY
+
+  - name: Shodan
+    apikey: YOUR_SHODAN_API_KEY
+
+  - name: Censys
+    apikey: YOUR_CENSYS_API_ID
+    secret: YOUR_CENSYS_SECRET
+```
 
 ## Future improvements
 

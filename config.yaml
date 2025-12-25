@@ -1,21 +1,11 @@
-# Amass Configuration File
-# This basic config enables better subdomain enumeration
-
-# Scope settings
 scope:
-  # DNS queries per second (increase for faster scans)
   dns_qps: 1000
 
-# Resolver settings
 resolvers:
-  # Use public DNS servers
-  - 8.8.8.8  # Google
-  - 1.1.1.1  # Cloudflare
-  - 9.9.9.9  # Quad9
+  - 8.8.8.8
+  - 1.1.1.1
+  - 9.9.9.9
 
-# Data source options
-# Add API keys here for better results
-# Example:
-# data_sources:
-#   - name: virustotal
-#     apikey: YOUR_API_KEY_HERE
+data_sources:
+  - name: virustotal
+    apikey: a8dac4644a017b03d45f5333ba6fff866b4a2ef3f6b76a041b09ae3098480719

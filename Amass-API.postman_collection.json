@@ -135,7 +135,7 @@
 				],
 				"body": {
 					"mode": "raw",
-					"raw": "{\n    \"domain\": \"{{test_domain}}\"\n}",
+					"raw": "{\n    \"domain\": \"{{test_domain}}\",\n    \"mode\": \"{{scan_mode}}\"\n}",
 					"options": {
 						"raw": {
 							"language": "json"
@@ -151,7 +151,7 @@
 						"enumerate"
 					]
 				},
-				"description": "Start subdomain enumeration for a domain and return complete results. This endpoint waits for the scan to complete (5-10 minutes) before returning.\n\n**Note:** This is a long-running request. Set Postman timeout to at least 15 minutes.\n\n**Returns:**\n- Subdomain list (active and inactive)\n- DNS resolution data (IPs, CNAMEs)\n- WHOIS information (organizations, ASNs, countries)\n- Infrastructure analysis (cloud services, shared IPs)\n- Network graph visualization (saved as PNG file)"
+				"description": "Start subdomain enumeration for a domain and return complete results. This endpoint waits for the scan to complete (5-10 minutes) before returning.\n\n**Note:** This is a long-running request. Set Postman timeout to at least 15 minutes.\n\n**Parameters:**\n- domain (required): Target domain to scan\n- mode (optional): \"active\" or \"passive\" (default: \"active\")\n  - **active**: Full enumeration with HTTP checks, DNS resolution, WHOIS lookups\n  - **passive**: Only queries public sources, no direct target contact\n\n**Returns:**\n- Subdomain list (active and inactive in active mode)\n- DNS resolution data (IPs, CNAMEs) - active mode only\n- WHOIS information (organizations, ASNs, countries) - active mode only\n- Infrastructure analysis (cloud services, shared IPs) - active mode only\n- Network graph visualization (saved as PNG file)"
 			},
 			"response": [
 				{
@@ -166,7 +166,7 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"domain\": \"example.com\"\n}",
+							"raw": "{\n    \"domain\": \"example.com\",\n    \"mode\": \"active\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -248,7 +248,7 @@
 						],
 						"body": {
 							"mode": "raw",
-							"raw": "{\n    \"domain\": \"example.com\"\n}",
+							"raw": "{\n    \"domain\": \"example.com\",\n    \"mode\": \"active\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -458,6 +458,11 @@
 		{
 			"key": "test_domain",
 			"value": "example.com",
+			"type": "string"
+		},
+		{
+			"key": "scan_mode",
+			"value": "active",
 			"type": "string"
 		}
 	]

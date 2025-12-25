@@ -1,0 +1,3294 @@
+{
+    "domain": "zoho.com",
+    "scan_date": "2025-12-25 18:13:14",
+    "statistics": {
+        "total_discovered": 186,
+        "active_subdomains": 144,
+        "inactive_subdomains": 42,
+        "resolved_subdomains": 186,
+        "total_ips": 191,
+        "unique_ips": 78
+    },
+    "active_subdomains_list": [
+        "zoho.com",
+        "bigin.zoho.com",
+        "billing.zoho.com",
+        "download-accl.zoho.com",
+        "accounts.zoho.com",
+        "bookings.zoho.com",
+        "linkthread.zoho.com",
+        "developers.zoho.com",
+        "download0-accl.zoho.com",
+        "console.catalyst.zoho.com",
+        "discussions.zoho.com",
+        "crm-g11-sandbox.zoho.com",
+        "mailadmin.zoho.com",
+        "dataprep.zoho.com",
+        "attend.zoho.com",
+        "contracts.zoho.com",
+        "ediscovery.zoho.com",
+        "deskportal.zoho.com",
+        "bugbounty.zoho.com",
+        "developer.zoho.com",
+        "customer1-recruit.zoho.com",
+        "api-console.zoho.com",
+        "deluge.zoho.com",
+        "docssandbox.zoho.com",
+        "customer-reports.zoho.com",
+        "customer1-creator.zoho.com",
+        "backstage.zoho.com",
+        "directory.zoho.com",
+        "discussion.zoho.com",
+        "chat.zoho.com",
+        "customer-wiki.zoho.com",
+        "contacts.zoho.com",
+        "creatorapp.zoho.com",
+        "join.zoho.com",
+        "integrations.zoho.com",
+        "crmkbase.zoho.com",
+        "customer-creator.zoho.com",
+        "commerce.zoho.com",
+        "crm-ro.zoho.com",
+        "help.api.zoho.com",
+        "ma.zoho.com",
+        "creatorexport.zoho.com",
+        "bugtracker.zoho.com",
+        "files-me-accl.zoho.com",
+        "flow.zoho.com",
+        "bluepencil.zoho.com",
+        "pdf.zoho.com",
+        "analyticsapi.zoho.com",
+        "forums.catalyst.zoho.com",
+        "kbase.creator.zoho.com",
+        "connect.zoho.com",
+        "download2-accl.zoho.com",
+        "forums.zoho.com",
+        "home.zoho.com",
+        "help.zoho.com",
+        "crm.zoho.com",
+        "learn.zoho.com",
+        "api.marketplace-ro.zoho.com",
+        "notifications.antivirus.zoho.com",
+        "customer-mail.zoho.com",
+        "marketingautomation.zoho.com",
+        "landingpage.zoho.com",
+        "commerceplus.zoho.com",
+        "livecontent.zoho.com",
+        "marketingplus.zoho.com",
+        "customer-survey.zoho.com",
+        "mini.zoho.com",
+        "calendar.zoho.com",
+        "meetinglab.zoho.com",
+        "mobile.zoho.com",
+        "desk.zoho.com",
+        "inventory.zoho.com",
+        "meetingnew.zoho.com",
+        "livedesk.zoho.com",
+        "live.zoho.com",
+        "customer-invoice.zoho.com",
+        "download.zoho.com",
+        "books.zoho.com",
+        "notification.bugbounty.zoho.com",
+        "go.zoho.com",
+        "lens.zoho.com",
+        "rpa.zoho.com",
+        "gadgets.zoho.com",
+        "quartz.zoho.com",
+        "m.zoho.com",
+        "previewengine-accl.zoho.com",
+        "payments.zoho.com",
+        "search360alerts.zoho.com",
+        "nimbus-certtest.zoho.com",
+        "expense.zoho.com",
+        "meet.zoho.com",
+        "notebook.zoho.com",
+        "forms.zoho.com",
+        "peopleplus.zoho.com",
+        "domains.zoho.com",
+        "payroll.zoho.com",
+        "customer-books.zoho.com",
+        "analytics.zoho.com",
+        "campaigns.zoho.com",
+        "db.zoho.com",
+        "pagesense-collect.zoho.com",
+        "mail.zoho.com",
+        "blogs.zoho.com",
+        "cm.zoho.com",
+        "creator.zoho.com",
+        "recruit.zoho.com",
+        "assist.zoho.com",
+        "orchestly.zoho.com",
+        "mailer-tu.zoho.com",
+        "pagesense.zoho.com",
+        "crmplus.zoho.com",
+        "notifymw.zoho.com",
+        "mproxy-transmail.zoho.com",
+        "docs.zoho.com",
+        "reports.zoho.com",
+        "docs.catalyst.zoho.com",
+        "customer-wms.zoho.com",
+        "checkout.zoho.com",
+        "mailer-lp.zoho.com",
+        "search.zoho.com",
+        "cliq.zoho.com",
+        "community.zoho.com",
+        "invoice.zoho.com",
+        "blogsint.zoho.com",
+        "notifications-sd.zoho.com",
+        "profile.zoho.com",
+        "csuiteinfo.zoho.com",
+        "domain.zoho.com",
+        "referrals.zoho.com",
+        "api.marketplace.zoho.com",
+        "files-me.zoho.com",
+        "projects.zoho.com",
+        "mailws.zoho.com",
+        "delta.zoho.com",
+        "api.catalyst.zoho.com",
+        "notification-kms.zoho.com",
+        "mobile-transmail.zoho.com",
+        "people.zoho.com",
+        "previewengine.zoho.com",
+        "mailwsorg.zoho.com",
+        "issuing.zoho.com",
+        "docsupload.zoho.com",
+        "customer-expense.zoho.com",
+        "business.zoho.com"
+    ],
+    "detailed_results": [
+        {
+            "subdomain": "zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.155"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "bigin.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "crm.zoho.com"
+            }
+        },
+        {
+            "subdomain": "billing.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": "zs-us4-lcbooks-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "download-accl.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "172.105.35.221",
+                    "172.105.35.71"
+                ],
+                "cname": "download-accl.zohocal.com"
+            }
+        },
+        {
+            "subdomain": "accounts.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.100"
+                ],
+                "cname": "accounts.zohocloud.net"
+            }
+        },
+        {
+            "subdomain": "bookings.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.214"
+                ],
+                "cname": "zs-lc1-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "linkthread.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "developers.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.106"
+                ],
+                "cname": "platform.zoho.com"
+            }
+        },
+        {
+            "subdomain": "download0-accl.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "172.105.35.71",
+                    "172.105.35.221"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "console.catalyst.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.105"
+                ],
+                "cname": "zs-lc2-25-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "discussions.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "crm-g11-sandbox.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mailadmin.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "dataprep.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.101"
+                ],
+                "cname": "zs-lc3-19-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "attend.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "contracts.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.101"
+                ],
+                "cname": "zs-lc3-19-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "ediscovery.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": "zmvault.zoho.com"
+            }
+        },
+        {
+            "subdomain": "deskportal.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "bugbounty.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.107"
+                ],
+                "cname": "us4-pre-external.zoho.com"
+            }
+        },
+        {
+            "subdomain": "developer.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.106"
+                ],
+                "cname": "platform.zoho.com"
+            }
+        },
+        {
+            "subdomain": "customer1-recruit.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "api-console.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "zs-lc2-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "deluge.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.162"
+                ],
+                "cname": "dre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "docssandbox.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "zs-lc2-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "customer-reports.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "ZS-US4-LCZHOST.zohohost.com"
+            }
+        },
+        {
+            "subdomain": "customer1-creator.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "customer-creator.zoho.com"
+            }
+        },
+        {
+            "subdomain": "help.discussions.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "customer-wiki.zoho.com"
+            }
+        },
+        {
+            "subdomain": "backstage.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "api.creator.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "customer-wiki.zoho.com"
+            }
+        },
+        {
+            "subdomain": "directory.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.100"
+                ],
+                "cname": "accounts.zoho.com"
+            }
+        },
+        {
+            "subdomain": "discussion.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "chat.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.88"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "customer-wiki.zoho.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "ZS-US4-LCZHOST.zohohost.com"
+            }
+        },
+        {
+            "subdomain": "prestore.agents.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us4-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "contacts.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "zs-lc2-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "creatorapp.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.214"
+                ],
+                "cname": "zs-lc1-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "join.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.95"
+                ],
+                "cname": "assist.zoho.com"
+            }
+        },
+        {
+            "subdomain": "integrations.zoho.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "169.148.146.92"
+                ],
+                "cname": "integrations.zohocdn.com"
+            }
+        },
+        {
+            "subdomain": "crmkbase.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "customer-creator.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "ZS-US4-LCZHOST.zohohost.com"
+            }
+        },
+        {
+            "subdomain": "apihelp.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.241"
+                ],
+                "cname": "zurs-1.zoho.com"
+            }
+        },
+        {
+            "subdomain": "commerce.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.173"
+                ],
+                "cname": "sites.zoho.com"
+            }
+        },
+        {
+            "subdomain": "crm-ro.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.190.214"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "help.api.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.241"
+                ],
+                "cname": "zurs-1.zoho.com"
+            }
+        },
+        {
+            "subdomain": "ma.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": "zs-lc1-25-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "creatorexport.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.107"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "bugtracker.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.182.84"
+                ],
+                "cname": "zs-lc2-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "files-me-accl.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "172.105.35.221",
+                    "172.105.35.71"
+                ],
+                "cname": "files-me-accl.zohomesh.com"
+            }
+        },
+        {
+            "subdomain": "flow.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "bluepencil.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.182.84"
+                ],
+                "cname": "zs-lc2-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "pdf.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "analyticsapi.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "forums.catalyst.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "169.148.148.76"
+                ],
+                "cname": "desk.cs.zohohost.in"
+            }
+        },
+        {
+            "subdomain": "kbase.creator.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.241"
+                ],
+                "cname": "zurs-1.zoho.com"
+            }
+        },
+        {
+            "subdomain": "connect.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "zs-lc2-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "download2-accl.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "169.148.138.102",
+                    "169.148.138.101"
+                ],
+                "cname": "download-accl.zoho.com"
+            }
+        },
+        {
+            "subdomain": "forums.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "home.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.100"
+                ],
+                "cname": "accounts.zoho.com"
+            }
+        },
+        {
+            "subdomain": "help.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "103.89.74.88"
+                ],
+                "cname": "helpcenter.cs.zohohost.in"
+            }
+        },
+        {
+            "subdomain": "crm.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "learn.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "api.marketplace-ro.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.190.214"
+                ],
+                "cname": "zs-lc1-19-ro.zoho.com"
+            }
+        },
+        {
+            "subdomain": "predesk.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us4-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "notifications.antivirus.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.183"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "customer-mail.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "ZS-US4-LCZHOST.zohohost.com"
+            }
+        },
+        {
+            "subdomain": "marketingautomation.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.162"
+                ],
+                "cname": "zs-lc1-25.zoho.com"
+            }
+        },
+        {
+            "subdomain": "landingpage.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "zs-lc2-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "commerceplus.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.241"
+                ],
+                "cname": "zurs-1.zoho.com"
+            }
+        },
+        {
+            "subdomain": "livecontent.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "marketingplus.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "customer-survey.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": "ZS-US4-LCZHOST.zohohost.com"
+            }
+        },
+        {
+            "subdomain": "mini.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "calendar.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "meetinglab.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.182.84"
+                ],
+                "cname": "zs-lc2-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "mobile.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "desk.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": "support.zoho.com"
+            }
+        },
+        {
+            "subdomain": "inventory.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": "zs-us4-lcbooks-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "meetingnew.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.182.84"
+                ],
+                "cname": "zs-lc2-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "prewiki.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us4-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "livedesk.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "live.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": "zs-lc3-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "customer-invoice.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.80"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "download.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.227"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "smtpin2.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.23"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "books.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "notification.bugbounty.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.183"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "go.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": "tu.zoho.com"
+            }
+        },
+        {
+            "subdomain": "lens.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.182.84"
+                ],
+                "cname": "zs-lc2-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "pop.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.80"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "rpa.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": "zs-lc1-19-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "gadgets.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "quartz.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.101"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "prewiki-ro.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us3-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "predocsutil.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us4-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "m.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "mobile.zoho.com"
+            }
+        },
+        {
+            "subdomain": "previewengine-accl.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "169.148.138.107",
+                    "169.148.138.103"
+                ],
+                "cname": "previewengine-accl.zohocal.com"
+            }
+        },
+        {
+            "subdomain": "internal.marketplace.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.180"
+                ],
+                "cname": "zs-us4-lcinternal.zoho.com"
+            }
+        },
+        {
+            "subdomain": "payments.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.240"
+                ],
+                "cname": "zs-us4-lcpay.zoho.com"
+            }
+        },
+        {
+            "subdomain": "search360alerts.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "presolutions-ro.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us3-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "fbl.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "nimbus-certtest.zoho.com",
+            "active": true,
+            "status_code": 401,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "169.148.146.124"
+                ],
+                "cname": "finalcdtest.nimbuspop.com"
+            }
+        },
+        {
+            "subdomain": "expense.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "meet.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": "tu.zoho.com"
+            }
+        },
+        {
+            "subdomain": "notebook.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.162"
+                ],
+                "cname": "zs-lc1-25.zoho.com"
+            }
+        },
+        {
+            "subdomain": "forms.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.167"
+                ],
+                "cname": "zs-us4-lcpci-dss-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "peopleplus.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": "zs-lc3-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "domains.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.101"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "payroll.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": "zs-us4-lcbooks-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "mh.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.162"
+                ],
+                "cname": "zs-lc1-25.zoho.com"
+            }
+        },
+        {
+            "subdomain": "presupport.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.111"
+                ],
+                "cname": "zs-us4-lcpre-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "customer-books.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.79"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "analytics.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.128"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "campaigns.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.148"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "db.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": "zurs.zoho.com"
+            }
+        },
+        {
+            "subdomain": "pagesense-collect.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.114"
+                ],
+                "cname": "pre-external-h2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "mail.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "presolutions.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.112"
+                ],
+                "cname": "zs-us4-lcpre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "blogs.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.39.41.203"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "cm.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "creator.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.107"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "recruit.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": "zs-lc1-25-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "preexpense.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.50"
+                ],
+                "cname": "zs-us4-lcbooks-pre.zoho.com"
+            }
+        },
+        {
+            "subdomain": "assist.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.95"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "orchestly.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "zs-lc2-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "mailer-tu.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "pagesense.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.104"
+                ],
+                "cname": "zs-lc1-25-H2.zoho.com"
+            }
+        },
+        {
+            "subdomain": "crmplus.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "notifymw.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "smtpin.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.23"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mproxy-transmail.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mx3.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.44"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "crm-us4-download.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.186.180"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "docs.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.105"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "reports.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.128"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "docs.catalyst.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.155"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "customer-wms.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.75"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mail360-mx.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "165.173.182.7"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "checkout.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "eprotect-mx.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "165.173.182.7"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mailer-lp.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "imap.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.29"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "search.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.214"
+                ],
+                "cname": "zs-lc1-19.zoho.com"
+            }
+        },
+        {
+            "subdomain": "cliq.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.88"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "community.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.155"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "invoice.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.145"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mx8.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.44"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "imappro.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.131"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "blogsint.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.39.41.203"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "cloud-edgetesting.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.183.220"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "notifications-sd.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "profile.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.37"
+                ],
+                "cname": "contacts.zoho.com"
+            }
+        },
+        {
+            "subdomain": "mail360-mx2.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "165.173.182.7"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "cloud.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.180"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mx2.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.44"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "csuiteinfo.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.60"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "domain.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.241"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "referrals.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.83"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "api.marketplace.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.49"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "files-me.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.119"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "eprotect-mx3.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "165.173.182.7"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "projects.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.130"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "poppro.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.194"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mailws.zoho.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.28"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "delta.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.69"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "customer-support.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.53"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "sender1-op-f31.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.188.31"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "imapold.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.98"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "api.catalyst.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.97"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mx.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.44"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "sender-op-g41.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "135.84.80.211"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mx2-desk.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "165.173.182.5"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mail360-pop.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "165.173.182.8"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "notification-kms.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.183"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "sender-op-e23.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "135.84.80.203"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mobile-transmail.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.139"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "people.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.38"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "sender-of-g82.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "135.84.80.232"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "previewengine.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.39"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mailwsorg.zoho.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.143.189.94"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "smtpin3.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.23"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "issuing.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.43.251"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "sender-op-e21.zoho.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "135.84.80.201"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "docsupload.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.198"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "customer-expense.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.77"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "business.zoho.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.141.42.199"
+                ],
+                "cname": null
+            }
+        }
+    ],
+    "infrastructure": {
+        "top_organizations": {
+            "NTTA-204-141": 46,
+            "ZOHOC": 21,
+            "ZOHO-IN": 4,
+            "ZOHO-CSN": 4,
+            "LINODE": 2
+        },
+        "countries": {
+            "IN": 8
+        },
+        "top_asns": {
+            "AS2639": 67,
+            "AS56201": 8,
+            "AS63949": 2,
+            "AS16509": 1
+        },
+        "cloud_services": [
+            "2 IPs on Akamai",
+            "2 IPs on Linode",
+            "1 IPs on AWS"
+        ],
+        "shared_ips": [
+            "IP 204.141.42.139 hosts 17 subdomains",
+            "IP 204.141.42.49 hosts 13 subdomains",
+            "IP 204.141.42.199 hosts 11 subdomains",
+            "IP 204.141.42.37 hosts 9 subdomains",
+            "IP 204.141.43.104 hosts 8 subdomains",
+            "IP 204.141.42.145 hosts 7 subdomains",
+            "IP 204.141.42.38 hosts 7 subdomains",
+            "IP 136.143.189.112 hosts 7 subdomains",
+            "IP 204.141.42.241 hosts 5 subdomains",
+            "IP 136.143.182.84 hosts 5 subdomains"
+        ]
+    },
+    "whois_data": {
+        "135.84.80.201": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "135.84.80.0/22",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.130": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.104": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "169.148.148.76": {
+            "organization": "ZOHO-IN",
+            "country": "IN",
+            "cidr": "169.148.148.0/24",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "136.143.189.107": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.162": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.29": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.155": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.128": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.44": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "103.89.74.88": {
+            "organization": "ZOHO-IN",
+            "country": "IN",
+            "cidr": "103.89.74.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "169.148.146.124": {
+            "organization": "ZOHO-IN",
+            "country": "IN",
+            "cidr": "169.148.146.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "165.173.182.7": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "165.173.164.0/22, 165.173.168.0/21, 165.173.176.0/21",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "135.84.80.203": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "135.84.80.0/22",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.188.31": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "169.148.138.107": {
+            "organization": "ZOHO-CSN",
+            "country": "IN",
+            "cidr": "169.148.138.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "204.141.42.119": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.105": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.23": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "169.148.146.92": {
+            "organization": "ZOHO-IN",
+            "country": "IN",
+            "cidr": "169.148.146.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "204.141.42.214": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.227": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.38": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.107": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.60": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.114": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.241": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.80": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.182.84": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.199": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.83": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.94": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.50": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.53": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "165.173.182.5": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "165.173.164.0/22, 165.173.168.0/21, 165.173.176.0/21",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.69": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.131": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "169.148.138.101": {
+            "organization": "ZOHO-CSN",
+            "country": "IN",
+            "cidr": "169.148.138.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "204.141.43.240": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "135.84.80.232": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "135.84.80.0/22",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "52.39.41.203": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.0.0.0/10, 52.64.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "165.173.182.8": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "165.173.164.0/22, 165.173.168.0/21, 165.173.176.0/21",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.75": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "169.148.138.102": {
+            "organization": "ZOHO-CSN",
+            "country": "IN",
+            "cidr": "169.148.138.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "204.141.42.49": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.39": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.28": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.98": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.167": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "172.105.35.71": {
+            "organization": "LINODE",
+            "country": "Unknown",
+            "cidr": "172.104.0.0/16, 172.105.0.0/17, 172.105.128.0/20, 172.105.144.0/23, 172.105.146.0/24",
+            "asn": "AS63949",
+            "asn_description": "AKAMAI-LINODE-AP Akamai Connected Cloud, SG"
+        },
+        "204.141.42.139": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.194": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.189.112": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.100": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.145": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.88": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.183": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "172.105.35.221": {
+            "organization": "LINODE",
+            "country": "Unknown",
+            "cidr": "172.104.0.0/16, 172.105.0.0/17, 172.105.128.0/20, 172.105.144.0/23, 172.105.146.0/24",
+            "asn": "AS63949",
+            "asn_description": "AKAMAI-LINODE-AP Akamai Connected Cloud, SG"
+        },
+        "204.141.42.148": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.105": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.79": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.198": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "135.84.80.211": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "135.84.80.0/22",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.173": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.95": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.37": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.106": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.97": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.183.220": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.77": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.101": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.190.214": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.251": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.42.180": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "204.141.43.80": {
+            "organization": "NTTA-204-141",
+            "country": "Unknown",
+            "cidr": "204.141.0.0/16",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "136.143.186.180": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        },
+        "169.148.138.103": {
+            "organization": "ZOHO-CSN",
+            "country": "IN",
+            "cidr": "169.148.138.0/23",
+            "asn": "AS56201",
+            "asn_description": "ZOHO-IN Zoho Corporation Pvt. Ltd, IN"
+        },
+        "136.143.189.111": {
+            "organization": "ZOHOC",
+            "country": "Unknown",
+            "cidr": "136.143.172.0/22, 136.143.176.0/20",
+            "asn": "AS2639",
+            "asn_description": "ZOHO-AS, US"
+        }
+    },
+    "findings": {
+        "interesting_subdomains": [
+            {
+                "subdomain": "developers.zoho.com",
+                "keyword": "dev",
+                "active": true
+            },
+            {
+                "subdomain": "mailadmin.zoho.com",
+                "keyword": "admin",
+                "active": true
+            },
+            {
+                "subdomain": "developer.zoho.com",
+                "keyword": "dev",
+                "active": true
+            },
+            {
+                "subdomain": "api-console.zoho.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "api.creator.zoho.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "apihelp.zoho.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "help.api.zoho.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "analyticsapi.zoho.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "api.marketplace-ro.zoho.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "customer-mail.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "nimbus-certtest.zoho.com",
+                "keyword": "test",
+                "active": true
+            },
+            {
+                "subdomain": "mail.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "mailer-tu.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "mproxy-transmail.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "mail360-mx.zoho.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "mailer-lp.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "cloud-edgetesting.zoho.com",
+                "keyword": "test",
+                "active": false
+            },
+            {
+                "subdomain": "mail360-mx2.zoho.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "api.marketplace.zoho.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "mailws.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "api.catalyst.zoho.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "mail360-pop.zoho.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "mobile-transmail.zoho.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "mailwsorg.zoho.com",
+                "keyword": "mail",
+                "active": true
+            }
+        ],
+        "potential_risks": [
+            "Development/Test subdomains are active and publicly accessible",
+            "Admin panel subdomain is publicly accessible"
+        ]
+    }
+}

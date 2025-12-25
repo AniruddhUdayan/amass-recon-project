@@ -11,23 +11,14 @@ import networkx as nx
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
 
-def run_amass(domain):
-    """
-    Run Amass enumeration to discover subdomains
-    Amass stores results in a database, so we need to:
-    1. Run 'amass enum' to discover subdomains
-    2. Run 'amass subs' to extract results from the database
-    """
-    print(f"Starting Amass enumeration for {domain}")
+def run_amass(domain, mode='active'):
+    print(f"Starting Amass enumeration for {domain} in {mode} mode")
 
-    # Get the directory where this script is located
     import os
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    # amass.exe is in the parent directory of the script
     amass_path = os.path.join(script_dir, '..', 'amass.exe')
     amass_path = os.path.abspath(amass_path)
 
-    # Config file path
     config_path = os.path.join(script_dir, '..', 'config.yaml')
     config_path = os.path.abspath(config_path)
 
@@ -36,35 +27,34 @@ def run_amass(domain):
         print(f"Using config file: {config_path}")
 
     try:
-        # Step 1: Run amass enum to discover and store subdomains in database
         print(f"Running amass enumeration (this may take up to 5 minutes)")
 
         enum_cmd = [amass_path, 'enum', '-d', domain, '-timeout', '5', '-nocolor']
 
-        # Add config file if it exists
+        if mode == 'passive':
+            enum_cmd.append('-passive')
+            enum_cmd.append('-v')  # Verbose shows which public sources are used
+            print("Using passive mode - only querying public sources (no direct target contact)")
+            print("Verbose mode enabled - you'll see which data sources are being used")
+
         if os.path.exists(config_path):
             enum_cmd.extend(['-config', config_path])
+            if mode == 'passive':
+                print("Config file loaded - API keys will be used if available")
 
-        # Run enumeration (results are stored in database)
-        # Don't capture output so progress bars are visible to user
+        # Don't capture output so we can see Amass progress bars in real-time
         enum_result = subprocess.run(
             enum_cmd,
-            timeout=360,  # 6 minutes timeout
-            capture_output=False,  # Let progress bars show in console
+            timeout=360, 
+            capture_output=False,
             text=True
         )
 
         print(f"\nEnumeration complete. Extracting results from database")
 
-        # Step 2: Extract results from the database using 'amass subs'
+        # Extract subdomains from Amass database
         subs_cmd = [amass_path, 'subs', '-d', domain, '-names', '-nocolor']
-
-        subs_result = subprocess.run(
-            subs_cmd,
-            timeout=60,  # Should be quick
-            capture_output=True,
-            text=True
-        )
+        subs_result = subprocess.run(subs_cmd, timeout=60, capture_output=True, text=True)
 
         if subs_result.returncode != 0:
             print(f"Failed to extract subdomains (return code: {subs_result.returncode})")
@@ -72,7 +62,6 @@ def run_amass(domain):
                 print(f"Error: {subs_result.stderr[:500]}")
             return []
 
-        # Parse subdomains from output
         if subs_result.stdout:
             lines = subs_result.stdout.strip().split('\n')
             subdomains = [line.strip() for line in lines if line.strip() and '.' in line]
@@ -88,10 +77,10 @@ def run_amass(domain):
             return []
 
     except subprocess.TimeoutExpired:
+        # If Amass times out, try to get partial results from database
         print("Amass enumeration timed out after 6 minutes")
         print("Attempting to extract partial results")
 
-        # Try to extract whatever was found before timeout
         try:
             subs_cmd = [amass_path, 'subs', '-d', domain, '-names', '-nocolor']
             subs_result = subprocess.run(subs_cmd, timeout=60, capture_output=True, text=True)
@@ -111,9 +100,7 @@ def run_amass(domain):
         return []
 
 def check_subdomain_active(subdomain):
-    """
-    Check if a subdomain is active by making HTTP/HTTPS requests
-    """
+    # Try HTTPS first, then HTTP
     protocols = ['https', 'http']
 
     for protocol in protocols:
@@ -121,7 +108,8 @@ def check_subdomain_active(subdomain):
             url = f"{protocol}://{subdomain}"
             response = requests.get(url, timeout=5, allow_redirects=True)
 
-            if response.status_code < 500:  # Any response less than 500 means it's responding
+            # Consider anything below 500 as "active"
+            if response.status_code < 500:
                 return {
                     'active': True,
                     'status_code': response.status_code,
@@ -130,7 +118,6 @@ def check_subdomain_active(subdomain):
         except requests.exceptions.RequestException:
             continue
         except Exception as e:
-            # Catch any other unexpected errors
             print(f"Error checking {subdomain}: {e}")
             continue
 
@@ -141,11 +128,7 @@ def check_subdomain_active(subdomain):
     }
 
 def resolve_dns(subdomain):
-    """
-    Resolve subdomain to IP addresses and get DNS information
-    """
     try:
-        # Get IP addresses using socket
         ip_info = socket.gethostbyname_ex(subdomain)
         ips = ip_info[2]
 
@@ -155,7 +138,7 @@ def resolve_dns(subdomain):
             'cname': None
         }
 
-        # Try to get CNAME record
+        # Try to get CNAME record if exists
         try:
             resolver = dns.resolver.Resolver()
             resolver.timeout = 3
@@ -169,7 +152,6 @@ def resolve_dns(subdomain):
         return dns_data
 
     except socket.gaierror:
-        # DNS resolution failed
         return {
             'resolved': False,
             'ips': [],
@@ -184,14 +166,11 @@ def resolve_dns(subdomain):
         }
 
 def lookup_whois(ip):
-    """
-    Perform WHOIS lookup on an IP address to get organization and network info
-    """
     try:
         obj = IPWhois(ip)
         result = obj.lookup_rdap(depth=1)
 
-        # Helper function to safely get values and ensure they're not None
+        # Helper to handle None values in WHOIS data
         def safe_get(value, default='Unknown'):
             return value if value is not None else default
 
@@ -217,39 +196,49 @@ def lookup_whois(ip):
             'asn_description': 'Unknown'
         }
 
-def validate_subdomains(subdomains):
-    """
-    Validate each subdomain to check if it's active, resolve DNS, and collect IPs for WHOIS
-    """
-    print(f"\nValidating {len(subdomains)} subdomains")
+def validate_subdomains(subdomains, mode='active'):
+    # In passive mode, skip HTTP/DNS checks to avoid direct target contact
+    if mode == 'passive':
+        print(f"\nPassive mode - skipping HTTP validation and DNS resolution for {len(subdomains)} subdomains")
+    else:
+        print(f"\nValidating {len(subdomains)} subdomains")
+
     validated_results = []
     all_ips = []
 
     for i, subdomain in enumerate(subdomains, 1):
         try:
-            print(f"Checking {i}/{len(subdomains)}: {subdomain}")
+            if mode == 'active':
+                print(f"Checking {i}/{len(subdomains)}: {subdomain}")
 
-            # Check if subdomain is active
-            status = check_subdomain_active(subdomain)
+                status = check_subdomain_active(subdomain)
+                dns_info = resolve_dns(subdomain)
 
-            # Resolve DNS
-            dns_info = resolve_dns(subdomain)
+                if dns_info['resolved'] and dns_info['ips']:
+                    all_ips.extend(dns_info['ips'])
 
-            # Collect IPs for later WHOIS lookup
-            if dns_info['resolved'] and dns_info['ips']:
-                all_ips.extend(dns_info['ips'])
-
-            result = {
-                'subdomain': subdomain,
-                'active': status['active'],
-                'status_code': status['status_code'],
-                'protocol': status['protocol'],
-                'dns': dns_info
-            }
+                result = {
+                    'subdomain': subdomain,
+                    'active': status['active'],
+                    'status_code': status['status_code'],
+                    'protocol': status['protocol'],
+                    'dns': dns_info
+                }
+            else:
+                result = {
+                    'subdomain': subdomain,
+                    'active': None,
+                    'status_code': None,
+                    'protocol': None,
+                    'dns': {
+                        'resolved': None,
+                        'ips': [],
+                        'cname': None
+                    }
+                }
 
             validated_results.append(result)
         except Exception as e:
-            # If validation fails for a subdomain, mark it as inactive and continue
             print(f"Error validating {subdomain}: {e}")
             validated_results.append({
                 'subdomain': subdomain,
@@ -266,9 +255,6 @@ def validate_subdomains(subdomains):
     return validated_results, all_ips
 
 def perform_whois_lookups(ips):
-    """
-    Perform WHOIS lookups on unique IP addresses
-    """
     unique_ips = list(set(ips))
     print(f"\nPerforming WHOIS lookup on {len(unique_ips)} unique IPs")
 
@@ -281,9 +267,6 @@ def perform_whois_lookups(ips):
     return whois_cache
 
 def analyze_infrastructure(results, whois_cache):
-    """
-    Analyze infrastructure based on DNS and WHOIS data
-    """
     analysis = {
         'total_ips': 0,
         'unique_ips': 0,
@@ -294,7 +277,6 @@ def analyze_infrastructure(results, whois_cache):
         'shared_ips': []
     }
 
-    # Collect all IPs
     all_ips = []
     for result in results:
         if result['dns']['resolved']:
@@ -303,7 +285,7 @@ def analyze_infrastructure(results, whois_cache):
     analysis['total_ips'] = len(all_ips)
     analysis['unique_ips'] = len(set(all_ips))
 
-    # Analyze organizations, countries, and ASNs
+    # Aggregate WHOIS data by organization, country, and ASN
     for ip, whois_data in whois_cache.items():
         org = whois_data.get('organization', 'Unknown') or 'Unknown'
         country = whois_data.get('country', 'Unknown') or 'Unknown'
@@ -316,7 +298,7 @@ def analyze_infrastructure(results, whois_cache):
         if asn != 'Unknown':
             analysis['asns'][asn] += 1
 
-    # Identify cloud services
+    # Detect cloud services by matching keywords in organization/ASN names
     cloud_keywords = {
         'AWS': ['Amazon', 'AWS', 'AMAZON'],
         'Google Cloud': ['Google', 'GCP', 'GOOGLE'],
@@ -342,7 +324,7 @@ def analyze_infrastructure(results, whois_cache):
         for service, count in detected_services.most_common()
     ]
 
-    # Find shared IPs (IPs hosting multiple subdomains)
+    # Find IPs hosting multiple subdomains (could indicate CDN or load balancer)
     ip_counter = Counter(all_ips)
     analysis['shared_ips'] = [
         f"IP {ip} hosts {count} subdomains"
@@ -352,53 +334,41 @@ def analyze_infrastructure(results, whois_cache):
     return analysis
 
 def generate_network_graph(domain, results, whois_cache, output_path):
-    """
-    Generate a visual network graph showing relationships between domain, subdomains, and IPs
-    """
     print("\nGenerating network visualization")
 
     try:
-        # Create directed graph
         G = nx.Graph()
 
-        # Add main domain as central node
         G.add_node(domain, node_type='domain', label=domain)
 
-        # Track nodes for coloring
         domain_nodes = [domain]
         active_subdomain_nodes = []
         inactive_subdomain_nodes = []
         ip_nodes = []
         org_nodes = []
 
-        # Add subdomains and their IPs
         for result in results:
             subdomain = result['subdomain']
             is_active = result['active']
 
-            # Add subdomain node
             G.add_node(subdomain, node_type='subdomain', active=is_active, label=subdomain)
 
-            # Connect subdomain to main domain
             G.add_edge(domain, subdomain)
 
-            # Track for coloring
             if is_active:
                 active_subdomain_nodes.append(subdomain)
             else:
                 inactive_subdomain_nodes.append(subdomain)
 
-            # Add IP nodes if DNS resolved
             if result['dns']['resolved'] and result['dns']['ips']:
                 for ip in result['dns']['ips']:
-                    # Add IP node if not already present
                     if ip not in G:
                         G.add_node(ip, node_type='ip', label=ip)
                         ip_nodes.append(ip)
 
-                        # Add organization node from WHOIS
                         if ip in whois_cache:
                             org = whois_cache[ip].get('organization', 'Unknown') or 'Unknown'
+                            # Only add org nodes for known, reasonably-named organizations
                             if org != 'Unknown' and org and len(org) < 30:
                                 org_label = f"{org[:25]}..." if len(org) > 25 else org
                                 if org not in G:
@@ -406,16 +376,12 @@ def generate_network_graph(domain, results, whois_cache, output_path):
                                     org_nodes.append(org)
                                 G.add_edge(ip, org)
 
-                    # Connect subdomain to IP
                     G.add_edge(subdomain, ip)
 
-        # Create figure with larger size
         plt.figure(figsize=(20, 14))
 
-        # Use spring layout for better visualization
         pos = nx.spring_layout(G, k=2, iterations=50, seed=42)
 
-        # Draw nodes with different colors based on type
         nx.draw_networkx_nodes(G, pos, nodelist=domain_nodes,
                               node_color='gold', node_size=3000,
                               node_shape='s', alpha=0.9, label='Domain')
@@ -436,23 +402,20 @@ def generate_network_graph(domain, results, whois_cache, output_path):
                               node_color='plum', node_size=1200,
                               alpha=0.7, label='Organizations')
 
-        # Draw edges
         nx.draw_networkx_edges(G, pos, alpha=0.3, edge_color='gray', width=1)
 
-        # Draw labels (only for domain, subdomains, and orgs to avoid clutter)
+        # Only show labels for domain, subdomains, and orgs 
         labels_to_draw = {}
         for node in G.nodes():
             node_type = G.nodes[node].get('node_type', '')
             if node_type in ['domain', 'subdomain', 'organization']:
                 label = G.nodes[node].get('label', node)
-                # Truncate long subdomain labels
                 if node_type == 'subdomain' and len(label) > 30:
                     label = label[:27] + '...'
                 labels_to_draw[node] = label
 
         nx.draw_networkx_labels(G, pos, labels_to_draw, font_size=8, font_weight='bold')
 
-        # Add title and legend
         plt.title(f'Network Graph for {domain}\n{len(active_subdomain_nodes)} Active, {len(inactive_subdomain_nodes)} Inactive Subdomains | {len(ip_nodes)} Unique IPs | {len(org_nodes)} Organizations',
                   fontsize=14, fontweight='bold', pad=20)
 
@@ -460,7 +423,6 @@ def generate_network_graph(domain, results, whois_cache, output_path):
         plt.axis('off')
         plt.tight_layout()
 
-        # Save the graph
         plt.savefig(output_path, format='png', dpi=150, bbox_inches='tight')
         plt.close()
         print(f"Network graph saved to: {output_path}")
@@ -477,9 +439,6 @@ def generate_network_graph(domain, results, whois_cache, output_path):
         return False
 
 def generate_report(domain, results, whois_cache, infrastructure):
-    """
-    Generate a summary report with statistics
-    """
     total_subdomains = len(results)
     active_subdomains = [r for r in results if r['active']]
     inactive_subdomains = total_subdomains - len(active_subdomains)
@@ -511,8 +470,8 @@ def generate_report(domain, results, whois_cache, infrastructure):
             'potential_risks': []
         }
     }
-    
-    # Identify interesting subdomains
+
+    # Flag subdomains with keywords that might indicate sensitive services
     interesting_keywords = ['admin', 'dev', 'test', 'staging', 'api', 'vpn', 'mail', 'ftp']
     for result in results:
         subdomain = result['subdomain']
@@ -524,8 +483,7 @@ def generate_report(domain, results, whois_cache, infrastructure):
                     'active': result['active']
                 })
                 break
-    
-    # Add potential security risks
+
     if any('dev' in r['subdomain'].lower() or 'test' in r['subdomain'].lower() 
            for r in active_subdomains):
         report['findings']['potential_risks'].append(
@@ -540,9 +498,6 @@ def generate_report(domain, results, whois_cache, infrastructure):
     return report
 
 def save_results(report, output_file):
-    """
-    Save the results to a JSON file
-    """
     try:
         with open(output_file, 'w') as f:
             json.dump(report, f, indent=4)
@@ -555,43 +510,54 @@ def save_results(report, output_file):
         return False
 
 def main():
-    """
-    Main function to orchestrate the reconnaissance process
-    """
-    # Check if domain argument is provided
     if len(sys.argv) < 2:
-        print("Usage: python recon.py <domain>")
-        print("Example: python recon.py example.com")
+        print("Usage: python recon.py <domain> [mode]")
+        print("Example: python recon.py example.com active")
+        print("Example: python recon.py example.com passive")
+        print("Mode: 'active' (default) or 'passive'")
         sys.exit(1)
-    
+
     domain = sys.argv[1]
+    mode = sys.argv[2] if len(sys.argv) > 2 else 'active'
+
+    if mode not in ['active', 'passive']:
+        print(f"Invalid mode: {mode}. Must be 'active' or 'passive'")
+        sys.exit(1)
 
     print(f"Starting reconnaissance for domain: {domain}")
-    
-    # Step 1: Run Amass to discover subdomains
-    subdomains = run_amass(domain)
+
+    subdomains = run_amass(domain, mode)
 
     if not subdomains:
         print("No subdomains found")
         sys.exit(1)
-    
-    # Step 2: Validate subdomains and collect IPs
-    validated_results, all_ips = validate_subdomains(subdomains)
 
-    # Step 3: Perform WHOIS lookups on unique IPs
+    validated_results, all_ips = validate_subdomains(subdomains, mode)
+
+    # WHOIS and infrastructure analysis only for active mode
     whois_cache = {}
-    if all_ips:
+    if mode == 'active' and all_ips:
         whois_cache = perform_whois_lookups(all_ips)
+    elif mode == 'passive':
+        print("\nPassive mode - skipping WHOIS lookups (no IPs available)")
 
-    # Step 4: Analyze infrastructure
-    infrastructure = analyze_infrastructure(validated_results, whois_cache)
+    if mode == 'active':
+        infrastructure = analyze_infrastructure(validated_results, whois_cache)
+    else:
+        # Return empty infrastructure for passive mode
+        infrastructure = {
+            'total_ips': 0,
+            'unique_ips': 0,
+            'organizations': Counter(),
+            'countries': Counter(),
+            'asns': Counter(),
+            'cloud_services': [],
+            'shared_ips': []
+        }
 
-    # Step 5: Generate report
     report = generate_report(domain, validated_results, whois_cache, infrastructure)
 
-    # Step 6: Save results
     import os
-    # Use absolute path based on script location
     script_dir = os.path.dirname(os.path.abspath(__file__))
     outputs_dir = os.path.join(script_dir, '..', 'outputs')
     outputs_dir = os.path.abspath(outputs_dir)
@@ -602,11 +568,9 @@ def main():
         print("Failed to save results")
         sys.exit(1)
 
-    # Step 7: Generate network visualization
     graph_output_file = os.path.join(outputs_dir, f"{domain}_network_graph.png")
     generate_network_graph(domain, validated_results, whois_cache, graph_output_file)
 
-    # Step 8: Print summary
     print(f"\nTotal subdomains discovered: {report['statistics']['total_discovered']}")
     print(f"Active subdomains: {report['statistics']['active_subdomains']}")
     print(f"Inactive subdomains: {report['statistics']['inactive_subdomains']}")

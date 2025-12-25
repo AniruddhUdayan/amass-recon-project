@@ -7,9 +7,7 @@ services:
     ports:
       - "3000:3000"
     volumes:
-      # Mount outputs directory to persist results
       - ./outputs:/app/outputs
-      # Optional: Mount config for easy updates without rebuild
       - ./config.yaml:/app/config.yaml:ro
     environment:
       - NODE_ENV=production
