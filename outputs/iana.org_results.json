@@ -1,0 +1,56 @@
+{
+    "domain": "iana.org",
+    "scan_date": "2025-12-24 20:52:52",
+    "statistics": {
+        "total_discovered": 1,
+        "active_subdomains": 1,
+        "inactive_subdomains": 0,
+        "resolved_subdomains": 1,
+        "total_ips": 1,
+        "unique_ips": 1
+    },
+    "active_subdomains_list": [
+        "iana.org"
+    ],
+    "detailed_results": [
+        {
+            "subdomain": "iana.org",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "192.0.43.8"
+                ],
+                "cname": null
+            }
+        }
+    ],
+    "infrastructure": {
+        "top_organizations": {
+            "ICANN": 1
+        },
+        "countries": {
+            "null": 1
+        },
+        "top_asns": {
+            "AS16876": 1
+        },
+        "cloud_services": [],
+        "shared_ips": []
+    },
+    "whois_data": {
+        "192.0.43.8": {
+            "organization": "ICANN",
+            "country": null,
+            "cidr": "192.0.32.0/20",
+            "asn": "AS16876",
+            "asn_description": "ICANN-DC, US"
+        }
+    },
+    "findings": {
+        "interesting_subdomains": [],
+        "potential_risks": []
+    }
+}

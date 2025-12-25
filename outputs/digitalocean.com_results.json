@@ -1,0 +1,66 @@
+{
+    "domain": "digitalocean.com",
+    "scan_date": "2025-12-24 21:05:49",
+    "statistics": {
+        "total_discovered": 1,
+        "active_subdomains": 1,
+        "inactive_subdomains": 0,
+        "resolved_subdomains": 1,
+        "total_ips": 2,
+        "unique_ips": 2
+    },
+    "active_subdomains_list": [
+        "digitalocean.com"
+    ],
+    "detailed_results": [
+        {
+            "subdomain": "digitalocean.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.19.173.68",
+                    "104.19.174.68"
+                ],
+                "cname": null
+            }
+        }
+    ],
+    "infrastructure": {
+        "top_organizations": {
+            "CLOUDFLARENET": 2
+        },
+        "countries": {
+            "null": 2
+        },
+        "top_asns": {
+            "AS13335": 2
+        },
+        "cloud_services": [
+            "2 IPs on Cloudflare"
+        ],
+        "shared_ips": []
+    },
+    "whois_data": {
+        "104.19.173.68": {
+            "organization": "CLOUDFLARENET",
+            "country": null,
+            "cidr": "104.16.0.0/12",
+            "asn": "AS13335",
+            "asn_description": "CLOUDFLARENET, US"
+        },
+        "104.19.174.68": {
+            "organization": "CLOUDFLARENET",
+            "country": null,
+            "cidr": "104.16.0.0/12",
+            "asn": "AS13335",
+            "asn_description": "CLOUDFLARENET, US"
+        }
+    },
+    "findings": {
+        "interesting_subdomains": [],
+        "potential_risks": []
+    }
+}

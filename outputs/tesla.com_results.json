@@ -1,0 +1,2686 @@
+{
+    "domain": "tesla.com",
+    "scan_date": "2025-12-25 12:28:49",
+    "statistics": {
+        "total_discovered": 128,
+        "active_subdomains": 81,
+        "inactive_subdomains": 47,
+        "resolved_subdomains": 125,
+        "total_ips": 166,
+        "unique_ips": 96
+    },
+    "active_subdomains_list": [
+        "tesla.com",
+        "service.tesla.com",
+        "kronos.tesla.com",
+        "livestream.tesla.com",
+        "digitalassets-contents.tesla.com",
+        "live-data.europe.fn.tesla.com",
+        "accounts.tesla.com",
+        "fleetview.fn.tesla.com",
+        "auth.tesla.com",
+        "static-assets.tesla.com",
+        "gpv.tesla.com",
+        "employeefeedback.tesla.com",
+        "epc.tesla.com",
+        "digitalassets.tesla.com",
+        "fleetview.europe.fn.tesla.com",
+        "fleet-api.prd.eu.vn.cloud.tesla.com",
+        "fleet-api.prd.na.vn.cloud.tesla.com",
+        "fleetview.prd.europe.fn.tesla.com",
+        "digitalassets-secure.tesla.com",
+        "image-emails.tesla.com",
+        "cdn-design.tesla.com",
+        "fleet-auth.prd.vn.cloud.tesla.com",
+        "developer.tesla.com",
+        "edr.tesla.com",
+        "pub.email.tesla.com",
+        "dex.ops.bn.na.vn.cloud.tesla.com",
+        "live-data.america.fn.tesla.com",
+        "mobile-links.prd.vn.cloud.tesla.com",
+        "media-server-api.prd.vn.cloud.tesla.com",
+        "errlog.tesla.com",
+        "ir.tesla.com",
+        "cyberbeer.tesla.com",
+        "cua-chat-ui.tesla.com",
+        "tripx-alpha.prd.vn.cloud.tesla.com",
+        "autodiscover.c.tesla.com",
+        "live-data.prd.america.fn.tesla.com",
+        "finops.tesla.com",
+        "fleetview.prd.america.fn.tesla.com",
+        "live-data.prd.europe.fn.tesla.com",
+        "gigabier.tesla.com",
+        "logcollection.tesla.com",
+        "www.tesla.com",
+        "energylibrary.tesla.com",
+        "mobile-ops-links.prd.vn.cloud.tesla.com",
+        "courses.tesla.com",
+        "api-firebolt-stage.tesla.com",
+        "powerhub.energy.tesla.com",
+        "warehouse.tesla.com",
+        "partners.tesla.com",
+        "live-data.fn.tesla.com",
+        "digitalassets-shop.tesla.com",
+        "auth-global.tesla.com",
+        "engage.tesla.com",
+        "sso.tesla.com",
+        "checkout-ui-assets.tesla.com",
+        "shop.tesla.com",
+        "ul.engage.tesla.com",
+        "uicrashtracer.tesla.com",
+        "itanswers.tesla.com",
+        "akamai-apigateway-finplateng-defi.tesla.com",
+        "business-ui-ownership.tesla.com",
+        "ehs.tesla.com",
+        "hnd13-gpgw1.tesla.com",
+        "media-server-qr.prd.america.vn.cloud.tesla.com",
+        "url8833.tesla.com",
+        "dal11-gpgw1.tesla.com",
+        "teslatequila.tesla.com",
+        "livestreamapi-test.tesla.com",
+        "tradepartnertickets.tesla.com",
+        "akamai-apigateway-stg-warpcxml.tesla.com",
+        "grid.tesla.com",
+        "static-assets-teslaaccount.tesla.com",
+        "akamai-apigateway-reassignments-api.tesla.com",
+        "ownerapi-api.prd.usw.vn.cloud.tesla.com",
+        "myapps.tesla.com",
+        "mfs-supplier.tesla.com",
+        "reassignment-ui.tesla.com",
+        "url2547.tesla.com",
+        "dro.tesla.com",
+        "ownership.tesla.com",
+        "ams13-gpgw1.tesla.com"
+    ],
+    "detailed_results": [
+        {
+            "subdomain": "tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "2.18.55.207",
+                    "2.18.48.207",
+                    "23.7.244.207",
+                    "2.18.52.207",
+                    "2.18.54.207",
+                    "23.40.100.207",
+                    "2.18.53.207",
+                    "2.18.51.207",
+                    "2.18.50.207",
+                    "2.18.49.207"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "service.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "service.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "kronos.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "kronos.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "livestream.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "livestream.tesla.com-v1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "digitalassets-contents.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "151.101.210.92"
+                ],
+                "cname": "digitalassets-contents.tesla.com.multicdn.cloudinary.com"
+            }
+        },
+        {
+            "subdomain": "apac-cppm.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.220.175.77",
+                    "18.142.88.200"
+                ],
+                "cname": "apac-cppm.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "mobile.kronos.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.13.61.251",
+                    "52.89.16.173"
+                ],
+                "cname": "frontend-app-1817070613.us-west-2.elb.amazonaws.com"
+            }
+        },
+        {
+            "subdomain": "live-data.europe.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "54.75.101.220"
+                ],
+                "cname": "live-data.prd.europe.fn.tesla.com"
+            }
+        },
+        {
+            "subdomain": "feedback.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.34.75"
+                ],
+                "cname": "fb-na.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "accounts.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "accounts.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "teslacmgap01.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "20.44.215.54"
+                ],
+                "cname": "teslacmgap01.southeastasia.cloudapp.azure.com"
+            }
+        },
+        {
+            "subdomain": "em1488.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": false,
+                "ips": [],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "fleetview.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "35.85.174.122"
+                ],
+                "cname": "fleetview.america.fn.tesla.com"
+            }
+        },
+        {
+            "subdomain": "auth.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "auth.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "teslacmgeu01.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "20.76.242.91"
+                ],
+                "cname": "teslacmgeu01.westeurope.cloudapp.azure.com"
+            }
+        },
+        {
+            "subdomain": "static-assets.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "static-assets.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "gpv.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.53.29"
+                ],
+                "cname": "gpv.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "wdm.kronos.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "44.227.162.90",
+                    "52.36.185.222",
+                    "52.38.42.230"
+                ],
+                "cname": "kronos-wdm-nlb-0558dc9e908f5182.elb.us-west-2.amazonaws.com"
+            }
+        },
+        {
+            "subdomain": "employeefeedback.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.34.75"
+                ],
+                "cname": "employeefeedback.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "epc.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "epc.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "digitalassets.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.183.98",
+                    "49.44.183.83"
+                ],
+                "cname": "digitalassets.tesla.com.multicdn.cloudinary.com"
+            }
+        },
+        {
+            "subdomain": "fleetview.europe.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.210.26.136"
+                ],
+                "cname": "fleetview.prd.europe.fn.tesla.com"
+            }
+        },
+        {
+            "subdomain": "fleet-api.prd.eu.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "54.228.206.56"
+                ],
+                "cname": "epuca-prd.euw1.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "robotaxi-app-feedback-prd.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.198.234",
+                    "49.44.183.80"
+                ],
+                "cname": "robotaxi-app-feedback-prd.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "fleet-api.prd.na.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.11.254.23"
+                ],
+                "cname": "epuca-prd.usw2.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "fleetview.prd.europe.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.210.26.136"
+                ],
+                "cname": "npuca-prd.euw1.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "digitalassets-secure.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.183.105",
+                    "49.44.183.35"
+                ],
+                "cname": "digitalassets-secure.tesla.com.multicdn.cloudinary.com"
+            }
+        },
+        {
+            "subdomain": "emails.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "13.111.18.27"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mta.emails.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "13.111.62.118"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "image-emails.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "image-emails.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "mta5.emails.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "13.111.88.53"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "mta3.emails.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "13.111.88.2"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "click.emails.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "13.111.48.179"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "cdn-design.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "cdn-design.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "fleet-auth.prd.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.183.66",
+                    "49.44.183.58"
+                ],
+                "cname": "fleet-auth.prd.vn.cloud.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "robotaxi-app-feedback-eng.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.183.75",
+                    "49.44.183.96",
+                    "49.44.183.83",
+                    "49.44.183.88",
+                    "49.44.183.82",
+                    "49.44.183.90",
+                    "49.44.183.65",
+                    "49.44.183.67",
+                    "49.44.183.74"
+                ],
+                "cname": "robotaxi-app-feedback-eng.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "developer.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "developer.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "edr.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "edr.tesla.com-v1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "pub.email.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "136.147.129.35"
+                ],
+                "cname": "pub.s7.exacttarget.com"
+            }
+        },
+        {
+            "subdomain": "dex.ops.bn.na.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.41.108.229"
+                ],
+                "cname": "npudex.ops.bn-usw2.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "live-data.america.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "35.85.174.122"
+                ],
+                "cname": "live-data.prd.america.fn.tesla.com"
+            }
+        },
+        {
+            "subdomain": "mobile-links.prd.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "66.17.16.64"
+                ],
+                "cname": "npuca-prd.usw.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "media-server-api.prd.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "66.17.14.95"
+                ],
+                "cname": "usw-prd5x-media-npumedia-prd.teslafleet.akadns.net"
+            }
+        },
+        {
+            "subdomain": "errlog.tesla.com",
+            "active": true,
+            "status_code": 401,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "errlog.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "ir.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "ir.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "forums.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": false,
+                "ips": [],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "cyberbeer.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "cyberbeer.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "cua-chat-ui.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "cua-chat-ui.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "em7799.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": false,
+                "ips": [],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "tripx-alpha.prd.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "66.17.16.64"
+                ],
+                "cname": "npuca-prd.usw.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "autodiscover.c.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "40.99.111.24",
+                    "40.104.68.24",
+                    "52.98.57.136",
+                    "40.104.68.40"
+                ],
+                "cname": "autodiscover.outlook.com"
+            }
+        },
+        {
+            "subdomain": "live-data.prd.america.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "44.231.72.244"
+                ],
+                "cname": "npuca-prd.usw2.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "finops.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "fleetview.prd.america.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "44.231.72.244"
+                ],
+                "cname": "npuca-prd.usw2.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "live-data.prd.europe.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "54.76.135.36"
+                ],
+                "cname": "npuca-prd.euw1.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "gigabier.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-vfx.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-vfx.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "logcollection.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "logcollection.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "www.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "www.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "energylibrary.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "sc-eu-cppm.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "173.222.44.221"
+                ],
+                "cname": "eu-vsc-rad.tesla.com"
+            }
+        },
+        {
+            "subdomain": "mobile-ops-links.prd.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "44.231.72.244"
+                ],
+                "cname": "npuca-prd.usw2.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "courses.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "courses.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "api-firebolt-stage.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "powerhub.energy.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "23.220.91.189"
+                ],
+                "cname": "powerhub.sn.tesla.services"
+            }
+        },
+        {
+            "subdomain": "warehouse.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.204.89"
+                ],
+                "cname": "warehouse.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "partners.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "partners.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "live-data.fn.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "54.218.161.170"
+                ],
+                "cname": "live-data.america.fn.tesla.com"
+            }
+        },
+        {
+            "subdomain": "digitalassets-shop.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "49.44.183.105",
+                    "49.44.183.35"
+                ],
+                "cname": "digitalassets-shop.tesla.com.multicdn.cloudinary.com"
+            }
+        },
+        {
+            "subdomain": "auth-global.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "auth-global.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "engage.tesla.com",
+            "active": true,
+            "status_code": 202,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "52.222.236.84",
+                    "52.222.236.5",
+                    "52.222.236.101",
+                    "52.222.236.55"
+                ],
+                "cname": "d26t17nbk55wf2.cloudfront.net"
+            }
+        },
+        {
+            "subdomain": "integration.kronos.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "44.230.170.147",
+                    "54.148.233.28",
+                    "44.235.96.113"
+                ],
+                "cname": "kronos-int-nlb-b099a04cb3e75405.elb.us-west-2.amazonaws.com"
+            }
+        },
+        {
+            "subdomain": "api.kronos.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "35.81.96.94",
+                    "44.234.232.236",
+                    "100.21.132.193"
+                ],
+                "cname": "kronos-api-nlb-9096be9c0c5be87b.elb.us-west-2.amazonaws.com"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-stg-finplateng.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-stg-finplateng.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "sso.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "tslaso.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-stg-packaging2.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-stg-packaging2.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "checkout-ui-assets.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "checkout-ui-assets.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "shop.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "shop.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "ul.engage.tesla.com",
+            "active": true,
+            "status_code": 202,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "3.171.214.23",
+                    "3.171.214.15",
+                    "3.171.214.44",
+                    "3.171.214.85"
+                ],
+                "cname": "d1e60lajz6qsud.cloudfront.net"
+            }
+        },
+        {
+            "subdomain": "serviceapi.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "serviceapi.tesla.com-v1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "uicrashtracer.tesla.com",
+            "active": true,
+            "status_code": 401,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "uicrashtracer.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "itanswers.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "204.74.99.100"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-finplateng-defi.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-finplateng-defi.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "business-ui-ownership.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "business-ui-ownership.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "ehs.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "teslacmgus01.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "20.66.127.201"
+                ],
+                "cname": "teslacmgus01.westus.cloudapp.azure.com"
+            }
+        },
+        {
+            "subdomain": "hnd13-gpgw1.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.52.30"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "teslacmgcn01.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "20.239.26.4"
+                ],
+                "cname": "teslacmgcn01.eastasia.cloudapp.azure.com"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-vfx-stg.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-vfx-stg.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-warp3pl.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-warp3pl.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "media-server-qr.prd.america.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "66.17.14.95"
+                ],
+                "cname": "usw-prd5x-media-npumedia-prd.teslafleet.akadns.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-stg-inventorytxnextapi.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-stg-inventorytxnextapi.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "url8833.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "54.250.209.117",
+                    "13.214.238.55"
+                ],
+                "cname": "sendgrid.net"
+            }
+        },
+        {
+            "subdomain": "origin-einvoicing.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.53.202"
+                ],
+                "cname": "warp-einvoicing.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "dal11-gpgw1.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.56.30"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "origin-bolt.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "8.244.67.137"
+                ],
+                "cname": "clsmdcegyp.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "teslatequila.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "teslatequila.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-deliveryopsapi1.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-deliveryopsapi1.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-stg-ops-warp3pl.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-stg-ops-warp3pl.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "livestreamapi-test.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "livestreamapi-test.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "origin-tcc-gw-stg.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "8.244.67.155"
+                ],
+                "cname": "edgeservices.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "tradepartnertickets.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-stg-warpcxml.tesla.com",
+            "active": true,
+            "status_code": 401,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-stg-warpcxml.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "grid.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "grid.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "static-assets-teslaaccount.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "o2.ptr556.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "149.72.134.64"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "o3.ptr1444.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "149.72.152.236"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "onboard.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "inside.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-reassignments-api.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-reassignments-api.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "origin-warp.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.53.142"
+                ],
+                "cname": "clsmdcwarpp.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "ptr2.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "117.50.14.178"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "ownerapi-api.prd.usw.vn.cloud.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "66.17.14.74"
+                ],
+                "cname": "epuca-prd.usw.vn.cloud.tesla.com"
+            }
+        },
+        {
+            "subdomain": "myapps.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "myapps.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-finplateng.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-finplateng.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "origin-www.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.66.11.55"
+                ],
+                "cname": "digitalhome.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "mfs-supplier.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "mfs-supplier.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-inventorytxnextapi.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-inventorytxnextapi.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-repair-api.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-repair-api.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "origin-teslaservice-api-stg.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.49.152"
+                ],
+                "cname": "clsgens.tesla.com.akadns.net"
+            }
+        },
+        {
+            "subdomain": "reassignment-ui.tesla.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "url2547.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "http",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "54.250.209.117",
+                    "13.214.238.55"
+                ],
+                "cname": "sendgrid.net"
+            }
+        },
+        {
+            "subdomain": "dro.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "external-na-pop1.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-deliveryopsapi.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-deliveryopsapi.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "ownership.tesla.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "ownership.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-stg-materials.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-stg-materials.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "o7.ptr6980.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "149.72.144.42"
+                ],
+                "cname": null
+            }
+        },
+        {
+            "subdomain": "akamai-apigateway-packaging2.tesla.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null,
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "104.122.216.85"
+                ],
+                "cname": "akamai-apigateway-packaging2.tesla.com.edgekey.net"
+            }
+        },
+        {
+            "subdomain": "ams13-gpgw1.tesla.com",
+            "active": true,
+            "status_code": 404,
+            "protocol": "https",
+            "dns": {
+                "resolved": true,
+                "ips": [
+                    "199.120.50.30"
+                ],
+                "cname": null
+            }
+        }
+    ],
+    "infrastructure": {
+        "top_organizations": {
+            "RELIANCEJIO-IN": 17,
+            "TESLA-1": 11,
+            "MSFT": 8,
+            "AKAMAI-PA": 8,
+            "AT-88-Z": 6
+        },
+        "countries": {
+            "IN": 17,
+            "EU": 8,
+            "CN": 1
+        },
+        "top_asns": {
+            "AS16509": 32,
+            "AS55836": 18,
+            "AS394161": 14,
+            "AS33905": 10,
+            "AS8075": 8
+        },
+        "cloud_services": [
+            "32 IPs on AWS",
+            "13 IPs on Akamai",
+            "8 IPs on Microsoft Azure",
+            "1 IPs on Fastly"
+        ],
+        "shared_ips": [
+            "IP 104.122.216.85 hosts 59 subdomains",
+            "IP 44.231.72.244 hosts 3 subdomains",
+            "IP 199.120.34.75 hosts 2 subdomains",
+            "IP 35.85.174.122 hosts 2 subdomains",
+            "IP 49.44.183.83 hosts 2 subdomains",
+            "IP 52.210.26.136 hosts 2 subdomains",
+            "IP 49.44.183.105 hosts 2 subdomains",
+            "IP 49.44.183.35 hosts 2 subdomains",
+            "IP 66.17.16.64 hosts 2 subdomains",
+            "IP 66.17.14.95 hosts 2 subdomains"
+        ]
+    },
+    "whois_data": {
+        "149.72.134.64": {
+            "organization": "SENDGRID-149-72-0-0-16",
+            "country": "Unknown",
+            "cidr": "149.72.0.0/16",
+            "asn": "AS11377",
+            "asn_description": "SENDGRID, US"
+        },
+        "20.66.127.201": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "20.33.0.0/16, 20.34.0.0/15, 20.36.0.0/14, 20.40.0.0/13, 20.48.0.0/12, 20.64.0.0/10, 20.128.0.0/16",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "13.111.62.118": {
+            "organization": "SALESF-3",
+            "country": "Unknown",
+            "cidr": "13.108.0.0/14",
+            "asn": "AS14340",
+            "asn_description": "SALESFORCE, US"
+        },
+        "49.44.183.58": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "13.214.238.55": {
+            "organization": "AMAZON-SIN",
+            "country": "Unknown",
+            "cidr": "13.214.0.0/15",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "2.18.50.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "49.44.183.83": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "199.120.53.142": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "49.44.183.74": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "8.244.67.155": {
+            "organization": "LVLT-8-244-67-0-24",
+            "country": "Unknown",
+            "cidr": "8.244.67.0/24",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "52.222.236.101": {
+            "organization": "AMAZO-CF",
+            "country": "Unknown",
+            "cidr": "52.222.128.0/17",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "52.89.16.173": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.84.0.0/14, 52.88.0.0/13",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "49.44.183.67": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "52.222.236.84": {
+            "organization": "AMAZO-CF",
+            "country": "Unknown",
+            "cidr": "52.222.128.0/17",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "100.21.132.193": {
+            "organization": "AMAZO-ZPDX",
+            "country": "Unknown",
+            "cidr": "100.20.0.0/14",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "35.85.174.122": {
+            "organization": "AMAZON-ZPDX",
+            "country": "Unknown",
+            "cidr": "35.80.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "13.111.88.2": {
+            "organization": "SALESF-3",
+            "country": "Unknown",
+            "cidr": "13.108.0.0/14",
+            "asn": "AS14340",
+            "asn_description": "SALESFORCE, US"
+        },
+        "66.17.16.64": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "66.17.0.0/18",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "44.230.170.147": {
+            "organization": "AMAZO-ZPDX",
+            "country": "Unknown",
+            "cidr": "44.224.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "173.222.44.221": {
+            "organization": "AKAMAI",
+            "country": "Unknown",
+            "cidr": "173.222.0.0/15",
+            "asn": "AS20940",
+            "asn_description": "AKAMAI-ASN1, NL"
+        },
+        "54.75.101.220": {
+            "organization": "AMAZON-2011L",
+            "country": "Unknown",
+            "cidr": "54.64.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "49.44.183.35": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "54.76.135.36": {
+            "organization": "AMAZON-2011L",
+            "country": "Unknown",
+            "cidr": "54.64.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "20.239.26.4": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "20.192.0.0/10",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "199.120.53.202": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "52.11.254.23": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.0.0.0/10, 52.64.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "199.120.53.29": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "54.148.233.28": {
+            "organization": "AMAZON",
+            "country": "Unknown",
+            "cidr": "54.144.0.0/12, 54.160.0.0/11, 54.192.0.0/12, 54.208.0.0/13, 54.216.0.0/14, 54.220.0.0/15",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "3.171.214.15": {
+            "organization": "AMAZON-CF",
+            "country": "Unknown",
+            "cidr": "3.168.0.0/14",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "149.72.144.42": {
+            "organization": "SENDGRID-149-72-0-0-16",
+            "country": "Unknown",
+            "cidr": "149.72.0.0/16",
+            "asn": "AS11377",
+            "asn_description": "SENDGRID, US"
+        },
+        "40.104.68.24": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "40.74.0.0/15, 40.76.0.0/14, 40.80.0.0/12, 40.96.0.0/12, 40.112.0.0/13, 40.120.0.0/14, 40.124.0.0/16, 40.125.0.0/17",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "104.122.216.85": {
+            "organization": "AKAMAI",
+            "country": "Unknown",
+            "cidr": "104.64.0.0/10",
+            "asn": "AS16625",
+            "asn_description": "AKAMAI-AS, US"
+        },
+        "2.18.51.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "149.72.152.236": {
+            "organization": "SENDGRID-149-72-0-0-16",
+            "country": "Unknown",
+            "cidr": "149.72.0.0/16",
+            "asn": "AS11377",
+            "asn_description": "SENDGRID, US"
+        },
+        "8.244.67.137": {
+            "organization": "LVLT-8-244-67-0-24",
+            "country": "Unknown",
+            "cidr": "8.244.67.0/24",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "52.220.175.77": {
+            "organization": "AMAZON-SIN",
+            "country": "Unknown",
+            "cidr": "52.220.0.0/15",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "49.44.183.88": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "66.17.14.74": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "66.17.0.0/18",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "49.44.183.98": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "199.120.50.30": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "18.142.88.200": {
+            "organization": "AMAZON-SIN",
+            "country": "Unknown",
+            "cidr": "18.142.0.0/15",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "2.18.54.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "49.44.183.75": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "2.18.55.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "13.111.18.27": {
+            "organization": "SALESF-3",
+            "country": "Unknown",
+            "cidr": "13.108.0.0/14",
+            "asn": "AS14340",
+            "asn_description": "SALESFORCE, US"
+        },
+        "13.111.88.53": {
+            "organization": "SALESF-3",
+            "country": "Unknown",
+            "cidr": "13.108.0.0/14",
+            "asn": "AS14340",
+            "asn_description": "SALESFORCE, US"
+        },
+        "49.44.183.65": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "49.44.183.90": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "52.38.42.230": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.0.0.0/10, 52.64.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "49.44.183.82": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "54.250.209.117": {
+            "organization": "AMAZO-ZNRT2",
+            "country": "Unknown",
+            "cidr": "54.250.0.0/16",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "199.120.49.152": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "52.222.236.55": {
+            "organization": "AMAZO-CF",
+            "country": "Unknown",
+            "cidr": "52.222.128.0/17",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "204.74.99.100": {
+            "organization": "SECURITYSERVICES",
+            "country": "Unknown",
+            "cidr": "204.74.99.0/24, 204.74.100.0/22, 204.74.104.0/21, 204.74.112.0/22",
+            "asn": "AS12008",
+            "asn_description": "SECURITYSERVICES, US"
+        },
+        "3.171.214.44": {
+            "organization": "AMAZON-CF",
+            "country": "Unknown",
+            "cidr": "3.168.0.0/14",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "49.44.183.105": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "2.18.52.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "23.220.91.189": {
+            "organization": "AKAMAI",
+            "country": "Unknown",
+            "cidr": "23.192.0.0/11",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "49.44.198.234": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "20.76.242.91": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "20.33.0.0/16, 20.34.0.0/15, 20.36.0.0/14, 20.40.0.0/13, 20.48.0.0/12, 20.64.0.0/10, 20.128.0.0/16",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "54.228.206.56": {
+            "organization": "AMAZO-ZL3",
+            "country": "Unknown",
+            "cidr": "54.228.0.0/15",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "13.111.48.179": {
+            "organization": "SALESF-3",
+            "country": "Unknown",
+            "cidr": "13.108.0.0/14",
+            "asn": "AS14340",
+            "asn_description": "SALESFORCE, US"
+        },
+        "52.36.185.222": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.0.0.0/10, 52.64.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "117.50.14.178": {
+            "organization": "UCLOUD-NET",
+            "country": "CN",
+            "cidr": "117.50.0.0/16",
+            "asn": "AS4808 23724",
+            "asn_description": "Unknown"
+        },
+        "44.227.162.90": {
+            "organization": "AMAZO-ZPDX",
+            "country": "Unknown",
+            "cidr": "44.224.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "3.171.214.85": {
+            "organization": "AMAZON-CF",
+            "country": "Unknown",
+            "cidr": "3.168.0.0/14",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "49.44.204.89": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "49.44.183.80": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "52.13.61.251": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.0.0.0/10, 52.64.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "35.81.96.94": {
+            "organization": "AMAZON-ZPDX",
+            "country": "Unknown",
+            "cidr": "35.80.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "44.234.232.236": {
+            "organization": "AMAZO-ZPDX",
+            "country": "Unknown",
+            "cidr": "44.224.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "40.99.111.24": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "40.74.0.0/15, 40.76.0.0/14, 40.80.0.0/12, 40.96.0.0/12, 40.112.0.0/13, 40.120.0.0/14, 40.124.0.0/16, 40.125.0.0/17",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "23.7.244.207": {
+            "organization": "AKAMAI",
+            "country": "Unknown",
+            "cidr": "23.0.0.0/12",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "54.218.161.170": {
+            "organization": "AMAZO-ZPDX4",
+            "country": "Unknown",
+            "cidr": "54.218.0.0/16",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "23.40.100.207": {
+            "organization": "AKAMAI",
+            "country": "Unknown",
+            "cidr": "23.32.0.0/11, 23.64.0.0/14",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "199.120.56.30": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "49.44.183.96": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "2.18.48.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "2.18.49.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "52.41.108.229": {
+            "organization": "AT-88-Z",
+            "country": "Unknown",
+            "cidr": "52.0.0.0/10, 52.64.0.0/12",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "199.66.11.55": {
+            "organization": "TM-758",
+            "country": "Unknown",
+            "cidr": "199.66.8.0/22",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "136.147.129.35": {
+            "organization": "SFDC-3",
+            "country": "Unknown",
+            "cidr": "136.146.0.0/15",
+            "asn": "AS14340",
+            "asn_description": "SALESFORCE, US"
+        },
+        "52.98.57.136": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "52.96.0.0/12, 52.112.0.0/14",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "44.231.72.244": {
+            "organization": "AMAZO-ZPDX",
+            "country": "Unknown",
+            "cidr": "44.224.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "66.17.14.95": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "66.17.0.0/18",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "199.120.52.30": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "49.44.183.66": {
+            "organization": "RELIANCEJIO-IN",
+            "country": "IN",
+            "cidr": "49.32.0.0/12",
+            "asn": "AS55836",
+            "asn_description": "RELIANCEJIO-IN Reliance Jio Infocomm Limited, IN"
+        },
+        "52.210.26.136": {
+            "organization": "AMAZON-DUB",
+            "country": "Unknown",
+            "cidr": "52.208.0.0/13",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "199.120.34.75": {
+            "organization": "TESLA-1",
+            "country": "Unknown",
+            "cidr": "199.120.32.0/20, 199.120.48.0/21, 199.120.56.0/23",
+            "asn": "AS394161",
+            "asn_description": "TESLA, US"
+        },
+        "151.101.210.92": {
+            "organization": "SKYCA-3",
+            "country": "Unknown",
+            "cidr": "151.101.0.0/16",
+            "asn": "AS54113",
+            "asn_description": "FASTLY, US"
+        },
+        "3.171.214.23": {
+            "organization": "AMAZON-CF",
+            "country": "Unknown",
+            "cidr": "3.168.0.0/14",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "52.222.236.5": {
+            "organization": "AMAZO-CF",
+            "country": "Unknown",
+            "cidr": "52.222.128.0/17",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "2.18.53.207": {
+            "organization": "AKAMAI-PA",
+            "country": "EU",
+            "cidr": "2.18.48.0/20",
+            "asn": "AS33905",
+            "asn_description": "AKAMAI-AMS, NL"
+        },
+        "44.235.96.113": {
+            "organization": "AMAZO-ZPDX",
+            "country": "Unknown",
+            "cidr": "44.224.0.0/11",
+            "asn": "AS16509",
+            "asn_description": "AMAZON-02, US"
+        },
+        "40.104.68.40": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "40.74.0.0/15, 40.76.0.0/14, 40.80.0.0/12, 40.96.0.0/12, 40.112.0.0/13, 40.120.0.0/14, 40.124.0.0/16, 40.125.0.0/17",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        },
+        "20.44.215.54": {
+            "organization": "MSFT",
+            "country": "Unknown",
+            "cidr": "20.33.0.0/16, 20.34.0.0/15, 20.36.0.0/14, 20.40.0.0/13, 20.48.0.0/12, 20.64.0.0/10, 20.128.0.0/16",
+            "asn": "AS8075",
+            "asn_description": "MICROSOFT-CORP-MSN-AS-BLOCK, US"
+        }
+    },
+    "findings": {
+        "interesting_subdomains": [
+            {
+                "subdomain": "fleet-api.prd.eu.vn.cloud.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "fleet-api.prd.na.vn.cloud.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "emails.tesla.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "mta.emails.tesla.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "image-emails.tesla.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "mta5.emails.tesla.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "mta3.emails.tesla.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "click.emails.tesla.com",
+                "keyword": "mail",
+                "active": false
+            },
+            {
+                "subdomain": "developer.tesla.com",
+                "keyword": "dev",
+                "active": true
+            },
+            {
+                "subdomain": "pub.email.tesla.com",
+                "keyword": "mail",
+                "active": true
+            },
+            {
+                "subdomain": "media-server-api.prd.vn.cloud.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "akamai-apigateway-vfx.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "api-firebolt-stage.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "api.kronos.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-stg-finplateng.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-stg-packaging2.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "serviceapi.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-finplateng-defi.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "akamai-apigateway-vfx-stg.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-warp3pl.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-stg-inventorytxnextapi.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-deliveryopsapi1.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-stg-ops-warp3pl.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "livestreamapi-test.tesla.com",
+                "keyword": "test",
+                "active": true
+            },
+            {
+                "subdomain": "akamai-apigateway-stg-warpcxml.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "akamai-apigateway-reassignments-api.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "ownerapi-api.prd.usw.vn.cloud.tesla.com",
+                "keyword": "api",
+                "active": true
+            },
+            {
+                "subdomain": "akamai-apigateway-finplateng.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-inventorytxnextapi.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-repair-api.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "origin-teslaservice-api-stg.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-deliveryopsapi.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-stg-materials.tesla.com",
+                "keyword": "api",
+                "active": false
+            },
+            {
+                "subdomain": "akamai-apigateway-packaging2.tesla.com",
+                "keyword": "api",
+                "active": false
+            }
+        ],
+        "potential_risks": [
+            "Development/Test subdomains are active and publicly accessible"
+        ]
+    }
+}

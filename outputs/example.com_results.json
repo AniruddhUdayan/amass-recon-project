@@ -1,0 +1,37 @@
+{
+    "domain": "example.com",
+    "scan_date": "2025-12-24 16:43:42",
+    "statistics": {
+        "total_discovered": 3,
+        "active_subdomains": 2,
+        "inactive_subdomains": 1
+    },
+    "active_subdomains_list": [
+        "example.com",
+        "www.example.com"
+    ],
+    "detailed_results": [
+        {
+            "subdomain": "example.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https"
+        },
+        {
+            "subdomain": "www.example.com",
+            "active": true,
+            "status_code": 200,
+            "protocol": "https"
+        },
+        {
+            "subdomain": "_dmarc.example.com",
+            "active": false,
+            "status_code": null,
+            "protocol": null
+        }
+    ],
+    "findings": {
+        "interesting_subdomains": [],
+        "potential_risks": []
+    }
+}

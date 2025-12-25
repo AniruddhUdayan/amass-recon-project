@@ -1,0 +1,24 @@
+{
+    "domain": "chatgpt.com",
+    "scan_date": "2025-12-24 20:00:40",
+    "statistics": {
+        "total_discovered": 1,
+        "active_subdomains": 1,
+        "inactive_subdomains": 0
+    },
+    "active_subdomains_list": [
+        "chatgpt.com"
+    ],
+    "detailed_results": [
+        {
+            "subdomain": "chatgpt.com",
+            "active": true,
+            "status_code": 403,
+            "protocol": "https"
+        }
+    ],
+    "findings": {
+        "interesting_subdomains": [],
+        "potential_risks": []
+    }
+}

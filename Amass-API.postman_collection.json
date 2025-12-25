@@ -1,0 +1,464 @@
+{
+	"info": {
+		"_postman_id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+		"name": "Amass Reconnaissance API",
+		"description": "API collection for OWASP Amass subdomain enumeration with DNS resolution, WHOIS lookups, and network visualization.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "12345678"
+	},
+	"item": [
+		{
+			"name": "Health Check",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/health",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"health"
+					]
+				},
+				"description": "Check if the API server is running and healthy. Returns server status, uptime, and configuration."
+			},
+			"response": [
+				{
+					"name": "Health Check Success",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/health",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"health"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"status\": \"healthy\",\n    \"uptime\": \"2h 15m 30s\",\n    \"timestamp\": \"2025-12-25T10:30:00.000Z\",\n    \"server\": {\n        \"port\": 3000,\n        \"environment\": \"production\",\n        \"nodeVersion\": \"v20.10.0\"\n    }\n}"
+				}
+			]
+		},
+		{
+			"name": "API Documentation",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						""
+					]
+				},
+				"description": "Get API documentation and available endpoints."
+			},
+			"response": [
+				{
+					"name": "API Documentation",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								""
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"message\": \"Amass Reconnaissance API\",\n    \"version\": \"1.0.0\",\n    \"endpoints\": {...}\n}"
+				}
+			]
+		},
+		{
+			"name": "Enumerate Domain (Full Scan)",
+			"event": [
+				{
+					"listen": "test",
+					"script": {
+						"exec": [
+							"pm.test(\"Status code is 200\", function () {",
+							"    pm.response.to.have.status(200);",
+							"});",
+							"",
+							"pm.test(\"Response has results\", function () {",
+							"    var jsonData = pm.response.json();",
+							"    pm.expect(jsonData).to.have.property('success');",
+							"    pm.expect(jsonData).to.have.property('results');",
+							"});",
+							"",
+							"pm.test(\"Domain matches request\", function () {",
+							"    var jsonData = pm.response.json();",
+							"    pm.expect(jsonData.domain).to.eql(pm.environment.get(\"test_domain\"));",
+							"});"
+						],
+						"type": "text/javascript"
+					}
+				}
+			],
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"domain\": \"{{test_domain}}\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/enumerate",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"enumerate"
+					]
+				},
+				"description": "Start subdomain enumeration for a domain and return complete results. This endpoint waits for the scan to complete (5-10 minutes) before returning.\n\n**Note:** This is a long-running request. Set Postman timeout to at least 15 minutes.\n\n**Returns:**\n- Subdomain list (active and inactive)\n- DNS resolution data (IPs, CNAMEs)\n- WHOIS information (organizations, ASNs, countries)\n- Infrastructure analysis (cloud services, shared IPs)\n- Network graph visualization (saved as PNG file)"
+			},
+			"response": [
+				{
+					"name": "Enumeration Success",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"domain\": \"example.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/enumerate",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"enumerate"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": true,\n    \"domain\": \"example.com\",\n    \"timestamp\": \"2025-12-25T10:30:00.000Z\",\n    \"results\": {\n        \"domain\": \"example.com\",\n        \"scan_date\": \"2025-12-25 10:30:00\",\n        \"statistics\": {\n            \"total_discovered\": 128,\n            \"active_subdomains\": 78,\n            \"inactive_subdomains\": 50,\n            \"resolved_subdomains\": 120,\n            \"total_ips\": 245,\n            \"unique_ips\": 89\n        },\n        \"infrastructure\": {\n            \"top_organizations\": {\n                \"Akamai Technologies\": 45,\n                \"Amazon\": 30,\n                \"Cloudflare\": 10\n            },\n            \"countries\": {\n                \"US\": 80,\n                \"EU\": 30,\n                \"Asia\": 18\n            },\n            \"cloud_services\": [\n                \"45 IPs on Akamai\",\n                \"30 IPs on AWS\",\n                \"10 IPs on Cloudflare\"\n            ],\n            \"shared_ips\": [\n                \"IP 104.20.30.15 hosts 5 subdomains\"\n            ]\n        },\n        \"detailed_results\": [\n            {\n                \"subdomain\": \"www.example.com\",\n                \"active\": true,\n                \"status_code\": 200,\n                \"protocol\": \"https\",\n                \"dns\": {\n                    \"resolved\": true,\n                    \"ips\": [\"93.184.216.34\"],\n                    \"cname\": null\n                }\n            }\n        ]\n    }\n}"
+				},
+				{
+					"name": "Invalid Domain",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"domain\": \"invalid domain!\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/enumerate",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"enumerate"
+							]
+						}
+					},
+					"status": "Bad Request",
+					"code": 400,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"error\": \"Invalid Input\",\n    \"message\": \"Invalid domain format. Please provide a valid domain name.\"\n}"
+				},
+				{
+					"name": "Enumeration Failed",
+					"originalRequest": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\n    \"domain\": \"example.com\"\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "{{base_url}}/enumerate",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"enumerate"
+							]
+						}
+					},
+					"status": "Internal Server Error",
+					"code": 500,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"success\": false,\n    \"error\": \"Enumeration Failed\",\n    \"message\": \"Failed to complete enumeration\",\n    \"domain\": \"example.com\"\n}"
+				}
+			]
+		},
+		{
+			"name": "Get Results for Domain",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/results/{{test_domain}}",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"results",
+						"{{test_domain}}"
+					]
+				},
+				"description": "Retrieve cached scan results for a specific domain. Returns the complete JSON results file if it exists."
+			},
+			"response": [
+				{
+					"name": "Results Found",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/results/example.com",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"results",
+								"example.com"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"domain\": \"example.com\",\n    \"scan_date\": \"2025-12-25 10:30:00\",\n    \"statistics\": {...},\n    \"detailed_results\": [...]\n}"
+				},
+				{
+					"name": "Results Not Found",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/results/notscanned.com",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"results",
+								"notscanned.com"
+							]
+						}
+					},
+					"status": "Not Found",
+					"code": 404,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"error\": \"Not Found\",\n    \"message\": \"No results found for domain: notscanned.com\"\n}"
+				}
+			]
+		},
+		{
+			"name": "List All Results",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{base_url}}/results",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"results"
+					]
+				},
+				"description": "Get a list of all available scan results with metadata (domain, file size, creation date, etc.)."
+			},
+			"response": [
+				{
+					"name": "List All Results",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/results",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"results"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"count\": 3,\n    \"results\": [\n        {\n            \"domain\": \"example.com\",\n            \"filename\": \"example.com_results.json\",\n            \"size\": 245678,\n            \"created\": \"2025-12-25T10:30:00.000Z\",\n            \"modified\": \"2025-12-25T10:35:00.000Z\",\n            \"url\": \"/results/example.com\"\n        },\n        {\n            \"domain\": \"tesla.com\",\n            \"filename\": \"tesla.com_results.json\",\n            \"size\": 512345,\n            \"created\": \"2025-12-24T14:20:00.000Z\",\n            \"modified\": \"2025-12-24T14:28:00.000Z\",\n            \"url\": \"/results/tesla.com\"\n        }\n    ]\n}"
+				},
+				{
+					"name": "No Results Available",
+					"originalRequest": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{base_url}}/results",
+							"host": [
+								"{{base_url}}"
+							],
+							"path": [
+								"results"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": "json",
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json"
+						}
+					],
+					"cookie": [],
+					"body": "{\n    \"count\": 0,\n    \"results\": [],\n    \"message\": \"No results available yet\"\n}"
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "base_url",
+			"value": "http://localhost:3000",
+			"type": "string"
+		},
+		{
+			"key": "test_domain",
+			"value": "example.com",
+			"type": "string"
+		}
+	]
+}
